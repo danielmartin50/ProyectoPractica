@@ -6,5 +6,5 @@ Esta línea es el 2do cambio.
 
 
 
-acá ESTÁ OTRA PRUEBA DESDE LA RAMA B
+Texto desde rama A (3er cambio).
 
